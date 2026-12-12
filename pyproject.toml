@@ -1,0 +1,13 @@
+[project]
+name = "ewald-shells"
+version = "0.1.0"
+description = "Ewald electrostatics in JAX with autodiff forces and a wavelength-resolved force decomposition"
+requires-python = ">=3.10"
+dependencies = ["jax", "numpy"]
+
+[project.optional-dependencies]
+examples = ["matplotlib"]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
